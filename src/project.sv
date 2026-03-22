@@ -1,7 +1,7 @@
 /*
  * Funny bird game
- * ui_in[0] = up
- * ui_in[1] = down
+ * ui_in[0] = go up
+ * ui_in[1] = start game
  *
  * SPDX-License-Identifier: Apache-2.0
  */
